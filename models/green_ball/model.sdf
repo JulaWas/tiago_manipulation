@@ -1,0 +1,45 @@
+<?xml version="1.0" ?>
+<sdf version='1.6'>
+  <model name='ball'>
+      <link name='ball_link'>
+        <gravity>true</gravity>
+        <collision name='collision'>
+          <geometry>
+            <sphere>
+              <radius>0.02</radius>
+            </sphere>
+          </geometry>
+          <contact>
+          <collide_without_contact>true</collide_without_contact>
+          <report_collisions>true</report_collisions>
+          </contact>
+        </collision>
+        <visual name='visual'>
+          <geometry>
+            <sphere>
+              <radius>0.02</radius>
+            </sphere>
+          </geometry>
+          <material>
+            <script>
+              <uri>model://green_ball/materials/scripts/ball.material</uri>
+              <name>Ball/Green</name>
+            </script>
+          </material>
+        </visual>
+          <inertial>
+            <mass>0.0027</mass>
+            <inertia>
+              <ixx>4.32e-07</ixx>
+              <ixy>0</ixy>
+              <ixz>0</ixz>
+              <iyy>4.32e-07</iyy>
+              <iyz>0</iyz>
+              <izz>4.32e-07</izz>
+            </inertia>
+          </inertial>
+      </link>
+      <plugin name="ball_bounce_plugin" filename="libball_bounce_plugin.so"/>
+    </model>
+</sdf>
+

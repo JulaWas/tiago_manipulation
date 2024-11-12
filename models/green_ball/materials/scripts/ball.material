@@ -1,0 +1,13 @@
+material Ball/Green
+{
+  technique
+  {
+    pass ambient
+    {
+      ambient 1 0 0 1
+      diffuse 1 0 0 1
+      specular 0.1 0.1 0.1 1
+    }
+  }
+}
+
